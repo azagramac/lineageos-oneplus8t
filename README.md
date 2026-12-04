@@ -183,3 +183,4 @@ Return to the main menu and tap **Reboot system now**. The first boot may take a
 * [LineageOS Official Wiki – OnePlus 8T (`kebab`)](https://wiki.lineageos.org/devices/kebab/install/variant1/)
 * [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools)
 * [MindTheGapps](https://wiki.lineageos.org/gapps/)
+* [LineageOS Kernel 4.19](https://github.com/LineageOS/android_kernel_oneplus_sm8250/tree/lineage-23.2)
