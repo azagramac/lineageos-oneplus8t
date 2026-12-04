@@ -24,24 +24,36 @@ Download the required files from the latest release into a single working direct
 
 Verify the integrity of your downloaded release assets before flashing by comparing their SHA-1 checksums:
 
-| File | Size | Description | SHA-1 Checksum |
-| :---- | :---- | :---- | :---- |
-| `lineage-23.2-20261009-nightly-kebab-signed.zip` | 1.24 GiB | LineageOS 23.2 ROM (Android 16) | `7929d9393247d02c05cfd19b957f36acbc232298` |
-| `MindTheGapps-16.0.0-arm64-20261023_034858.zip` | 500 MiB | Google Apps package (Optional) | `9e709366423223cf24b34c238897cb63cd95dbc4` |
-| `recovery.img` | 96 MiB | Lineage Recovery image | `0bb4578afb8339f77f7a8e5c614627f068dc8695` |
-| `boot.img` | 96 MiB | Kernel / Boot image | `f87d3bc5232a04c94546f8b321f0155ed58d99dd` |
-| `dtbo.img` | 24 MiB | Device Tree Blob Overlay | `864c20cf22e081ffa8b990f11b583eca535f1587` |
-| `build-manifest.xml` | 279 KiB | Repo build manifest | `b427ebded43dfaaf6ecd6bea748ccd05dc401cc8` |
-| `vbmeta.img` | 8 KiB | Android Verified Boot metadata | `b0cb9a38dd51e15b9c0cca6b85c395fc6630c4cf` |
-| `super_empty.img` | 5 KiB | Empty super partition image | `8682bc99e69b78f6208f11df2751136886b7a723` |
-| `copy-partitions-20261011-signed.zip` | 4 KiB | A/B slot partition synchronizer | `1c01d024f21978873bba9410869d2d7524589223` |
+| File | Size | Description | SHA-256 Checksum |
+| :--- | :---: | :--- | :--- |
+| `lineage-23.2-20261009-nightly-kebab-signed.zip` | 1.24 GiB | LineageOS 23.2 ROM (Android 16) | `1c0f65c327e7588e5a3dce78a852e83bfa275d1abdd96faee634b1c9f46025a5` |
+| `MindTheGapps-16.0.0-arm64-20261023_034858.zip` | 500 MiB | Google Apps package (Optional) | `6929593937cd85541228e4e5db9cbb5455338bf33c75eabf610de632ac155810` |
+| `recovery.img` | 96 MiB | Lineage Recovery image | `75ece04421a74de39e1fdc11b4ee4d2c3cfe0a655417e0db598710890add8c12` |
+| `boot.img` | 96 MiB | Kernel / Boot image | `112e039e59d1b7d79aab9b9d071c9519801abaada31e6db306ced0a9f9d750f8` |
+| `dtbo.img` | 24 MiB | Device Tree Blob Overlay | `736ecb4afbb76d1082385655ee708efc07c60fa70d92cd27f3f0e4c677e7da91` |
+| `build-manifest.xml` | 279 KiB | Repo build manifest | `953757bac3cfc86c391312fbe85bcb582bce77985bd0af4ee18261e2fdadc1d7` |
+| `vbmeta.img` | 8 KiB | Android Verified Boot metadata | `152473458158e5e8f1c7701c239713f16e6d5e392de44aaebf263460d3915df0` |
+| `super_empty.img` | 5 KiB | Empty super partition image | `f1707a8b69c43e270fe829070c24f0f6691acd44e221a474ac19d1f6b66ff4e6` |
+| `copy-partitions-20261011-signed.zip` | 4 KiB | A/B slot partition synchronizer | `98634a47553f4424642e269fd0e47713358266cd23e5797b4b27b8325be91103` |
 
 ### 🔍 Quick Verification (Linux / macOS)
 
 From the folder containing the downloaded release assets:
 
 ```bash
-shasum *
+sha256sum *
+```
+output
+```bash
+112e039e59d1b7d79aab9b9d071c9519801abaada31e6db306ced0a9f9d750f8  boot.img
+953757bac3cfc86c391312fbe85bcb582bce77985bd0af4ee18261e2fdadc1d7  build-manifest.xml
+98634a47553f4424642e269fd0e47713358266cd23e5797b4b27b8325be91103  copy-partitions-20261011-signed.zip
+736ecb4afbb76d1082385655ee708efc07c60fa70d92cd27f3f0e4c677e7da91  dtbo.img
+1c0f65c327e7588e5a3dce78a852e83bfa275d1abdd96faee634b1c9f46025a5  lineage-23.2-20261009-nightly-kebab-signed.zip
+6929593937cd85541228e4e5db9cbb5455338bf33c75eabf610de632ac155810  MindTheGapps-16.0.0-arm64-20261023_034858.zip
+75ece04421a74de39e1fdc11b4ee4d2c3cfe0a655417e0db598710890add8c12  recovery.img
+f1707a8b69c43e270fe829070c24f0f6691acd44e221a474ac19d1f6b66ff4e6  super_empty.img
+152473458158e5e8f1c7701c239713f16e6d5e392de44aaebf263460d3915df0  vbmeta.img
 ```
 
 ---
