@@ -61,6 +61,21 @@ f1707a8b69c43e270fe829070c24f0f6691acd44e221a474ac19d1f6b66ff4e6  super_empty.im
 
 ---
 
+## 🔐 OTA Signature Verification
+You can independently verify the cryptographic signature of the official LineageOS OTA package using the [LineageOS Online Verifier](https://download.lineageos.org/verify).
+
+Upload `lineage-23.2-20261009-nightly-kebab-signed.zip` to confirm it is an unmodified, officially signed LineageOS build:
+| File | Value |
+| :--- | :---: |
+|Status|✅ Signature check passed|
+|File Name|`lineage-23.2-20261009-nightly-kebab-signed.zip`|
+|Common Name / Org|"LineageOS (Seattle, Washington, US)"|
+|Public Key Fingerprint|`72:96:32:27:d6:6c:4c:4d:5f:a0:91:6a:c2:2c:79:3c:d4:5f:43:5c`|
+|Serial Number|`00e10413c773c3c54f`|
+|Validity|2017-01-07 to 2044-05-25|
+
+---
+
 ## ⚠️ Prerequisites
 
 Before starting, make sure you have:
