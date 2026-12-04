@@ -1,12 +1,13 @@
 <div align="center">
 
 # 📱 LineageOS 23.2 for OnePlus 8T (`kebab`)
+
 ![LineageOS](https://img.shields.io/badge/LineageOS-23.2-167C80?style=for-the-badge&logo=lineageos&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-16-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Device](https://img.shields.io/badge/Device-OnePlus%208T%20(kebab)-EB0028?style=for-the-badge&logo=oneplus&logoColor=white)
 ![Build Date](https://img.shields.io/badge/Build-2026--10--09-blue?style=for-the-badge)
 
-**Archive of the latest LineageOS 23.2 (Android 16) nightly build, recovery images, partition tools, and MindTheGapps**
+**Archive of the latest LineageOS 23.2 (Android 16) nightly build, recovery images, partition tools, and MindTheGapps.**
 
 </div>
 
@@ -20,9 +21,9 @@ Download the required files from the latest release into a single working direct
 
 ---
 
-## 📦 Release Assets & Checksums (SHA-1)
+## 📦 Release Assets & Checksums (SHA-256)
 
-Verify the integrity of your downloaded release assets before flashing by comparing their SHA-1 checksums:
+Verify the integrity of your downloaded release assets before flashing by comparing their SHA-256 checksums:
 
 | File | Size | Description | SHA-256 Checksum |
 | :--- | :---: | :--- | :--- |
@@ -43,7 +44,7 @@ From the folder containing the downloaded release assets:
 ```bash
 sha256sum *
 ```
-output
+Output:
 ```bash
 112e039e59d1b7d79aab9b9d071c9519801abaada31e6db306ced0a9f9d750f8  boot.img
 953757bac3cfc86c391312fbe85bcb582bce77985bd0af4ee18261e2fdadc1d7  build-manifest.xml
@@ -56,19 +57,45 @@ f1707a8b69c43e270fe829070c24f0f6691acd44e221a474ac19d1f6b66ff4e6  super_empty.im
 152473458158e5e8f1c7701c239713f16e6d5e392de44aaebf263460d3915df0  vbmeta.img
 ```
 
+*(On macOS, use `shasum -a 256 *`)*
+
 ---
 
 ## ⚠️ Prerequisites
 
 Before starting, make sure you have:
 
-* **Unlocked Bootloader** on your OnePlus 8T (`kebab`).
 * **Latest Stock Firmware** installed (OxygenOS 14 / Android 14 base) before migrating to LineageOS.
 * **ADB & Fastboot** (`platform-tools`) installed on your PC.
-* **Full Backup** of your personal data — this process will wipe the device.
-* **USB Debugging** enabled in *Settings > Developer options*.
+* **Full Backup** of your personal data — unlocking the bootloader and flashing will wipe the device.
+* **Developer Options** enabled (*Settings > About device > Version > tap Build number 7 times*).
 
 > **Disclaimer:** Flashing custom ROMs carries inherent risks. Proceed carefully and ensure your device model is **OnePlus 8T (`kebab`)** (KB2000, KB2001, KB2003, KB2005).
+
+---
+
+## 🔓 Unlocking the Bootloader
+
+Skip this section if your bootloader is already unlocked.
+
+1. In *Settings > System settings > Developer options*, enable **OEM unlocking** and **USB debugging**.
+2. Connect your phone to your PC via USB and reboot into bootloader mode:
+```bash
+adb reboot bootloader
+```
+
+3. Verify the device is detected:
+```bash
+fastboot devices
+```
+
+4. Unlock the bootloader:
+```bash
+fastboot oem unlock
+```
+
+5. On the phone screen, use the **Volume** keys to select **UNLOCK THE BOOTLOADER** and press the **Power** button to confirm.
+6. The device will wipe all user data and reboot automatically. Once booted, complete minimal setup and re-enable **USB debugging** in *Developer options*.
 
 ---
 
